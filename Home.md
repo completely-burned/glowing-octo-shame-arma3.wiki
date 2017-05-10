@@ -47,3 +47,5 @@ Welcome to the glowing-octo-shame-arma3 wiki!
 * в ящиках нет модулей для оружия
 
 [последнюю версию можно скачать тут](../releases)
+
+[текущие проекты](../projects)
